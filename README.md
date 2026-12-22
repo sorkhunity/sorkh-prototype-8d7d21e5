@@ -1,2 +1,8 @@
-# sorkh-prototype-8d7d21e5
-سامانه مدیریت فروش و بازرگانی افتخاریان — built with Sorkh.app
+# سامانه مدیریت فروش و بازرگانی افتخاریان
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
