@@ -129,7 +129,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
   return (
     <>
       {successMsg && (
-        <div className="fixed top-4 left-4 z-50 bg-emerald-600 text-white px-4 py-3 rounded-xl shadow-lg flex items-center gap-2 text-sm animate-bounce" dir="rtl">
+        <div className="fixed top-4 left-4 z-50 bg-[#3B82F6] text-white px-4 py-3 rounded-xl shadow-lg flex items-center gap-2 text-sm animate-bounce" dir="rtl">
           <CheckCircle className="w-5 h-5 shrink-0" />
           <span>{successMsg}</span>
         </div>
@@ -140,12 +140,12 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
           
           {/* Logo & Brand */}
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => setCurrentTab?.('dashboard')}>
-            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#3B82F6] to-blue-700 flex items-center justify-center text-white shadow-lg shadow-blue-500/20">
+            <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#3B82F6] to-[#1E293B] flex items-center justify-center text-white shadow-lg shadow-[#3B82F6]/20">
               <Building2 className="w-6 h-6" />
             </div>
             <div>
               <span className="text-2xl font-black tracking-tight text-white font-sans">amirx</span>
-              <span className="block text-[10px] text-blue-400 font-medium">راهکار جامع بازرگانی B2B</span>
+              <span className="block text-[10px] text-[#3B82F6] font-medium">راهکار جامع بازرگانی B2B</span>
             </div>
           </div>
 
@@ -159,8 +159,8 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
                   onClick={() => setCurrentTab?.(item.id)}
                   className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                     active 
-                      ? 'bg-[#3B82F6] text-white shadow-md shadow-blue-500/25' 
-                      : 'text-slate-300 hover:text-white hover:bg-slate-800/80'
+                      ? 'bg-[#3B82F6] text-white shadow-md shadow-[#3B82F6]/25' 
+                      : 'text-slate-300 hover:text-white hover:bg-[#1E293B]/80'
                   }`}
                 >
                   {item.label}
@@ -176,9 +176,9 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
             <button
               onClick={onOpenAdmin}
               aria-label="پنل مدیریت"
-              className="flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-semibold transition"
+              className="flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#1E293B] hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-semibold transition"
             >
-              <Shield className="w-4 h-4 text-blue-400" />
+              <Shield className="w-4 h-4 text-[#3B82F6]" />
               <span className="hidden sm:inline">پنل مدیریت</span>
             </button>
 
@@ -187,7 +187,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
               <button
                 onClick={() => setProfileModalOpen(true)}
                 aria-label="پروفایل کاربر"
-                className="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-blue-600/20 hover:bg-blue-600/30 border border-blue-500/30 text-white text-xs font-semibold transition"
+                className="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-[#3B82F6]/20 hover:bg-[#3B82F6]/30 border border-[#3B82F6]/30 text-white text-xs font-semibold transition"
               >
                 <div className="w-7 h-7 rounded-full bg-[#3B82F6] flex items-center justify-center text-white font-bold text-xs">
                   {user.name ? user.name.charAt(0) : 'ک'}
@@ -197,7 +197,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
             ) : (
               <button
                 onClick={() => { setAuthMode('login'); setAuthModalOpen(true); }}
-                className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#3B82F6] hover:bg-blue-600 text-white text-sm font-bold shadow-lg shadow-blue-500/25 transition active:scale-95"
+                className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#3B82F6] hover:bg-[#3B82F6] text-white text-sm font-bold shadow-lg shadow-[#3B82F6]/25 transition active:scale-95"
               >
                 <User className="w-4 h-4" />
                 <span>ورود / ثبت‌نام</span>
@@ -208,7 +208,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-label="منو"
-              className="md:hidden p-2.5 rounded-lg bg-slate-800 text-slate-300 hover:text-white"
+              className="md:hidden p-2.5 rounded-lg bg-[#1E293B] text-slate-300 hover:text-white"
             >
               <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 {mobileMenuOpen ? (
@@ -223,13 +223,13 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
 
         {/* Mobile Dropdown Menu */}
         {mobileMenuOpen && (
-          <div className="md:hidden bg-[#1E293B] border-b border-slate-800 px-4 py-4 space-y-2 animate-fadeIn" dir="rtl">
+          <div className="md:hidden bg-[#1E293B] border-b border-[#1E293B] px-4 py-4 space-y-2 animate-fadeIn" dir="rtl">
             {navItems.map((item) => (
               <button
                 key={item.id}
                 onClick={() => { setCurrentTab?.(item.id); setMobileMenuOpen(false); }}
                 className={`w-full text-right px-4 py-2.5 rounded-lg text-sm font-medium transition ${
-                  currentTab === item.id ? 'bg-[#3B82F6] text-white' : 'text-slate-300 hover:bg-slate-800'
+                  currentTab === item.id ? 'bg-[#3B82F6] text-white' : 'text-slate-300 hover:bg-[#1E293B]'
                 }`}
               >
                 {item.label}
@@ -241,7 +241,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
 
       {/* AUTH MODAL */}
       {authModalOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4" dir="rtl">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#1E293B]/80 backdrop-blur-sm p-4" dir="rtl">
           <div className="bg-[#1E293B] border border-slate-700/80 rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative text-slate-100">
             <button
               onClick={() => setAuthModalOpen(false)}
@@ -251,7 +251,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
             </button>
 
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-md">
+              <div className="w-10 h-10 rounded-xl bg-[#3B82F6] flex items-center justify-center text-white shadow-md">
                 <Building2 className="w-5 h-5" />
               </div>
               <div>
@@ -265,13 +265,13 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
               <button
                 onClick={handleGoogleLogin}
                 disabled={loading}
-                className="w-full flex items-center justify-center gap-3 py-3 px-4 rounded-xl bg-white hover:bg-slate-50 text-[#1F1F1F] font-semibold text-sm border border-[#747775] transition shadow-sm"
+                className="w-full flex items-center justify-center gap-3 py-3 px-4 rounded-xl bg-white hover:bg-slate-50 text-[#1E293B] font-semibold text-sm border border-[#3B82F6] transition shadow-sm"
               >
                 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24">
-                  <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
-                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/>
-                  <path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/>
-                  <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
+                  <path fill="#F8FAFC" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+                  <path fill="#1E293B" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/>
+                  <path fill="#3B82F6" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/>
+                  <path fill="#F8FAFC" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
                 </svg>
                 <span>ورود با حساب گوگل</span>
               </button>
@@ -284,7 +284,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
             </div>
 
             {/* Tab switch */}
-            <div className="grid grid-cols-2 bg-slate-800 p-1 rounded-xl mb-6 text-sm font-semibold">
+            <div className="grid grid-cols-2 bg-[#1E293B] p-1 rounded-xl mb-6 text-sm font-semibold">
               <button
                 onClick={() => setAuthMode('login')}
                 className={`py-2 rounded-lg transition ${authMode === 'login' ? 'bg-[#3B82F6] text-white shadow' : 'text-slate-400 hover:text-white'}`}
@@ -300,7 +300,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
             </div>
 
             {errorMsg && (
-              <div className="mb-4 p-3 bg-red-950/60 border border-red-800 text-red-300 rounded-xl text-xs flex items-center gap-2">
+              <div className="mb-4 p-3 bg-[#1E293B]/60 border border-[#1E293B] text-[#3B82F6] rounded-xl text-xs flex items-center gap-2">
                 <AlertCircle className="w-4 h-4 shrink-0" />
                 <span>{errorMsg}</span>
               </div>
@@ -316,7 +316,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="name@company.ir"
-                    className="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-blue-500"
+                    className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-[#3B82F6]"
                   />
                 </div>
                 <div>
@@ -327,13 +327,13 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="••••••••"
-                    className="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-blue-500"
+                    className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-[#3B82F6]"
                   />
                 </div>
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full mt-2 py-3 rounded-xl bg-[#3B82F6] hover:bg-blue-600 text-white font-bold text-sm shadow-lg shadow-blue-500/25 transition disabled:opacity-50"
+                  className="w-full mt-2 py-3 rounded-xl bg-[#3B82F6] hover:bg-[#3B82F6] text-white font-bold text-sm shadow-lg shadow-[#3B82F6]/25 transition disabled:opacity-50"
                 >
                   {loading ? 'در حال بررسی...' : 'ورود به سامانه amirx'}
                 </button>
@@ -348,7 +348,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="امیر رضایی"
-                    className="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2 text-sm text-white focus:outline-none focus:border-blue-500"
+                    className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-2 text-sm text-white focus:outline-none focus:border-[#3B82F6]"
                   />
                 </div>
                 <div>
@@ -359,7 +359,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="manager@company.ir"
-                    className="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2 text-sm text-white focus:outline-none focus:border-blue-500"
+                    className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-2 text-sm text-white focus:outline-none focus:border-[#3B82F6]"
                   />
                 </div>
                 <div>
@@ -370,7 +370,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="حداقل ۶ کاراکتر"
-                    className="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2 text-sm text-white focus:outline-none focus:border-blue-500"
+                    className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-2 text-sm text-white focus:outline-none focus:border-[#3B82F6]"
                   />
                 </div>
                 <div className="grid grid-cols-2 gap-3">
@@ -379,7 +379,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
                     <select
                       value={companySize}
                       onChange={(e) => setCompanySize(e.target.value)}
-                      className="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-blue-500"
+                      className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-[#3B82F6]"
                     >
                       <option value="1-10 نفر">۱ تا ۱۰ نفر</option>
                       <option value="10-50 نفر">۱۰ تا ۵۰ نفر</option>
@@ -391,7 +391,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
                     <select
                       value={salesGoal}
                       onChange={(e) => setSalesGoal(e.target.value)}
-                      className="w-full bg-slate-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-blue-500"
+                      className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-[#3B82F6]"
                     >
                       <option value="افزایش نرخ تبدیل">افزایش نرخ تبدیل لید</option>
                       <option value="سیستم‌سازی قیف">سیستم‌سازی کامل قیف</option>
@@ -402,7 +402,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full mt-3 py-3 rounded-xl bg-[#3B82F6] hover:bg-blue-600 text-white font-bold text-sm shadow-lg shadow-blue-500/25 transition disabled:opacity-50"
+                  className="w-full mt-3 py-3 rounded-xl bg-[#3B82F6] hover:bg-[#3B82F6] text-white font-bold text-sm shadow-lg shadow-[#3B82F6]/25 transition disabled:opacity-50"
                 >
                   {loading ? 'در حال ثبت‌نام...' : 'تکمیل ثبت‌نام و ورود'}
                 </button>
@@ -414,7 +414,7 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
 
       {/* PROFILE MODAL */}
       {profileModalOpen && user && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4" dir="rtl">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#1E293B]/80 backdrop-blur-sm p-4" dir="rtl">
           <div className="bg-[#1E293B] border border-slate-700/80 rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative text-slate-100">
             <button
               onClick={() => setProfileModalOpen(false)}
@@ -424,22 +424,22 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
             </button>
 
             <div className="flex items-center gap-4 mb-6">
-              <div className="w-14 h-14 rounded-2xl bg-[#3B82F6] flex items-center justify-center text-white font-black text-2xl shadow-lg shadow-blue-500/30">
+              <div className="w-14 h-14 rounded-2xl bg-[#3B82F6] flex items-center justify-center text-white font-black text-2xl shadow-lg shadow-[#3B82F6]/30">
                 {user.name ? user.name.charAt(0) : 'ک'}
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white">{user.name}</h3>
-                <p className="text-xs text-blue-400">{user.email}</p>
-                <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-blue-500/20 text-blue-300 text-[11px] font-semibold">
+                <p className="text-xs text-[#3B82F6]">{user.email}</p>
+                <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-[#3B82F6]/20 text-[#1E293B] text-[11px] font-semibold">
                   {user.role === 'owner' ? 'مدیر ارشد سیستم' : 'عضو تیم بازرگانی'}
                 </span>
               </div>
             </div>
 
-            <div className="space-y-3 bg-slate-900/60 p-4 rounded-xl border border-slate-800 text-sm mb-6">
+            <div className="space-y-3 bg-[#1E293B]/60 p-4 rounded-xl border border-[#1E293B] text-sm mb-6">
               <div className="flex justify-between">
                 <span className="text-slate-400">وضعیت حساب:</span>
-                <span className="text-emerald-400 font-semibold">فعال و تایید شده</span>
+                <span className="text-[#3B82F6] font-semibold">فعال و تایید شده</span>
               </div>
               <div className="flex justify-between">
                 <span className="text-slate-400">سایز سازمان:</span>
@@ -454,14 +454,14 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
             <div className="flex gap-3">
               <button
                 onClick={handleLogout}
-                className="flex-1 py-3 rounded-xl bg-red-600/20 hover:bg-red-600/30 border border-red-500/30 text-red-300 font-bold text-sm flex items-center justify-center gap-2 transition"
+                className="flex-1 py-3 rounded-xl bg-[#3B82F6]/20 hover:bg-[#3B82F6]/30 border border-[#3B82F6]/30 text-[#1E293B] font-bold text-sm flex items-center justify-center gap-2 transition"
               >
                 <LogOut className="w-4 h-4" />
                 <span>خروج از حساب</span>
               </button>
               <button
                 onClick={() => setProfileModalOpen(false)}
-                className="flex-1 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-sm transition"
+                className="flex-1 py-3 rounded-xl bg-[#1E293B] hover:bg-slate-700 text-slate-200 font-bold text-sm transition"
               >
                 بستن پنجره
               </button>
