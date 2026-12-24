@@ -28,6 +28,8 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
 
   useEffect(() => {
     checkAuth();
+    const interval = setInterval(checkAuth, 4000);
+    return () => clearInterval(interval);
   }, []);
 
   async function checkAuth() {
