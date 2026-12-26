@@ -1,5 +1,12 @@
 import { Lead, Activity, Course, Contract, Plan } from '../types';
 
+export const COURSE_CATEGORY_MAP: Record<string, string> = {
+  negotiation: 'مذاکره',
+  sales_funnel: 'قیف فروش',
+  sales_psychology: 'روانشناسی فروش',
+  team_management: 'مدیریت تیم'
+};
+
 export const INITIAL_PLANS: Plan[] = [
   {
     id: 'basic',
