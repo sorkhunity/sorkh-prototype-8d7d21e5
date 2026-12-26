@@ -3,35 +3,41 @@
 @tailwind utilities;
 
 :root {
-  /* قاعده ۶۰، ۳۰ و ۱۰: طلایی، قهوه‌ای، زرد و سفید */
-  --bg-primary: #FFFDF9; /* ۶۰٪ پس‌زمینه روشن، پاک و سفید مایل به کرم طلایی ملایم */
-  --surface: #FFFFFF;
-  --surface-card: #FFFFFF;
-  --text-main: #291D11; /* متن تیره قهوه‌ای بسیار غنی و خوانا */
-  --text-muted: #6B5744;
-  
-  --brand-brown: #5C3A19; /* ۳۰٪ ساختار، ناوبری، هدرها و کارت‌ها (قهوه‌ای گرم فاخر) */
-  --brand-brown-dark: #3F2610;
-  --brand-gold: #D99B26; /* ۳۰٪ ثانویه و فریم‌ها (طلایی متالیک) */
-  
-  --brand-yellow: #F5C518; /* ۱۰٪ رنگ تأکید، دکمه‌های اصلی و نکات برجسته (زرد زرین) */
-  --brand-yellow-hover: #E2B20D;
-
-  --background: #FFFDF9;
-  --foreground: #291D11;
+  --background: #FAFDF9; /* ۶۰٪ پس‌زمینه سفید/شیری */
+  --foreground: #2D1B0E;
   --card: #FFFFFF;
-  --card-foreground: #291D11;
-  --primary: #D99B26;
-  --primary-foreground: #291D11;
-  --secondary: #FAF3E8;
-  --muted-foreground: #6B5744;
-  --border: #E8D7BE;
-  --input: #E8D7BE;
+  --card-foreground: #2D1B0E;
+  --primary: #D99B26; /* ۱۰٪ طلایی برای دکمه‌ها و هایلایت‌ها */
+  --primary-foreground: #2D1B0E;
+  --secondary: #5C3A19; /* ۳۰٪ قهوه‌ای گرم برای ناوبری و ساختار */
+  --secondary-foreground: #FFFDF9;
+  --muted: #F5EFEB;
+  --muted-foreground: #7D6B5D;
+  --border: #E8DFD5;
+  --input: #E8DFD5;
+  --ring: #D99B26;
+  --accent: #F5C518; /* زرد درخشان */
 }
 
 body {
   background-color: var(--background);
   color: var(--foreground);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
   direction: rtl;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAFDF9;
+}
+::-webkit-scrollbar-thumb {
+  background: #D99B26;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B87D18;
 }
