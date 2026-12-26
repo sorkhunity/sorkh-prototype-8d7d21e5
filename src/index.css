@@ -3,19 +3,21 @@
 @tailwind utilities;
 
 :root {
-  --color-bg: #1E293B;
-  --color-surface: #0F172A;
-  --color-card: #1E293B;
-  --color-border: #334155;
-  --color-primary: #3B82F6;
-  --color-primary-hover: #2563EB;
-  --color-accent: #F8FAFC;
-  --color-text: #F1F5F9;
-  --color-text-muted: #94A3B8;
+  /* Golden, Brown, Yellow and White Brand Palette (60/30/10) */
+  --color-bg: #FFFDF9; /* 60% Background & surfaces: warm soft white / ivory */
+  --color-surface: #FAF6EE; /* 60% Secondary surface */
+  --color-card: #FFFFFF; /* 60% Card surface */
+  --color-border: #E6D9C3; /* Border color */
+  --color-primary: #D99B26; /* 10% Accent: brilliant golden */
+  --color-primary-hover: #C2851D;
+  --color-accent: #F5C518; /* 10% Highlight: warm yellow */
+  --color-secondary-nav: #5C3A19; /* 30% Structural & Navigation: rich authentic brown */
+  --color-text: #2C1F10; /* Dark readable text on light surface */
+  --color-text-muted: #7A6652; /* Muted text */
 }
 
 body {
-  background-color: var(--color-surface);
+  background-color: var(--color-bg);
   color: var(--color-text);
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
