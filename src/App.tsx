@@ -182,7 +182,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-[#1E293B] text-slate-100 font-sans selection:bg-[#3B82F6] selection:text-white" dir="rtl">
+    <div className="min-h-screen bg-[#FFFDF9] text-[#5C3A19] font-sans selection:bg-[#5C3A19] selection:text-white" dir="rtl">
       
       {/* Navbar */}
       <Navbar 
@@ -215,8 +215,8 @@ export default function App() {
 
       {/* Toast Notification */}
       {toastMessage && (
-        <div className="fixed bottom-6 left-6 z-50 bg-[#3B82F6] text-white px-5 py-3 rounded-2xl shadow-2xl flex items-center gap-3 border border-[#3B82F6] animate-bounce">
-          <Sparkles className="w-5 h-5 text-[#F8FAFC]" />
+        <div className="fixed bottom-6 left-6 z-50 bg-[#5C3A19] text-white px-5 py-3 rounded-2xl shadow-2xl flex items-center gap-3 border border-[#5C3A19] animate-bounce">
+          <Sparkles className="w-5 h-5 text-[#D99B26]" />
           <span className="font-medium text-sm">{toastMessage}</span>
         </div>
       )}
@@ -229,28 +229,28 @@ export default function App() {
           <div className="space-y-12">
             
             {/* Hero Section */}
-            <section className="relative overflow-hidden pt-12 pb-20 bg-gradient-to-b from-[#1E293B] via-[#1E293B] to-[#1E293B] border-b border-[#1E293B]">
+            <section className="relative overflow-hidden pt-12 pb-20 bg-gradient-to-b from-[#FFFDF9] via-[#FFFDF9] to-[#FFFDF9] border-b border-[#FFFDF9]">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                   
                   <div className="lg:col-span-7 space-y-6">
-                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#3B82F6]/10 border border-[#3B82F6]/20 text-[#1E293B] text-xs font-semibold">
+                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#5C3A19]/10 border border-[#5C3A19]/20 text-[#FFFDF9] text-xs font-semibold">
                       <Sparkles className="w-4 h-4" />
                       <span>سامانه جامع مدیریت بازرگانی B2B و قیف فروش</span>
                     </div>
                     
-                    <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight font-sans">
-                      سیستم‌سازی هوشمند قیف فروش با <span className="text-[#3B82F6]">amirx</span>
+                    <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#5C3A19] leading-tight font-sans">
+                      سیستم‌سازی هوشمند قیف فروش با <span className="text-[#5C3A19]">amirx</span>
                     </h1>
                     
-                    <p className="text-lg text-slate-300 leading-relaxed">
+                    <p className="text-lg text-[#5C3A19] leading-relaxed">
                       مدیریت یکپارچه لیدها، پیگیری خودکار بازاریابی، محاسبه پورسانت قراردادها و آموزش تخصصی تیم فروش در یک بستر مدرن و بدون پیچیدگی.
                     </p>
 
                     <div className="flex flex-wrap gap-4 pt-2">
                       <button 
                         onClick={() => setCurrentTab('pipeline')}
-                        className="px-8 py-4 bg-[#3B82F6] hover:bg-[#3B82F6] text-white font-bold rounded-2xl shadow-xl shadow-[#3B82F6]/20 flex items-center gap-3 transition transform hover:-translate-y-0.5"
+                        className="px-8 py-4 bg-[#5C3A19] hover:bg-[#5C3A19] text-white font-bold rounded-2xl shadow-xl shadow-[#5C3A19]/20 flex items-center gap-3 transition transform hover:-translate-y-0.5"
                       >
                         <Target className="w-5 h-5" />
                         <span>ورود به قیف فروش و لیدها</span>
@@ -258,49 +258,49 @@ export default function App() {
 
                       <button 
                         onClick={() => setShowLeadModal(true)}
-                        className="px-6 py-4 bg-[#1E293B] hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold rounded-2xl flex items-center gap-2.5 transition"
+                        className="px-6 py-4 bg-[#FFFDF9] hover:bg-slate-700 text-[#5C3A19] border border-slate-700 font-bold rounded-2xl flex items-center gap-2.5 transition"
                       >
-                        <Plus className="w-5 h-5 text-[#3B82F6]" />
+                        <Plus className="w-5 h-5 text-[#5C3A19]" />
                         <span>افزودن لید جدید</span>
                       </button>
                     </div>
 
-                    <div className="grid grid-cols-3 gap-6 pt-8 border-t border-[#1E293B]">
+                    <div className="grid grid-cols-3 gap-6 pt-8 border-t border-[#FFFDF9]">
                       <div>
-                        <div className="text-2xl lg:text-3xl font-black text-white">۴۵٪</div>
-                        <div className="text-xs text-slate-400 mt-1">افزایش نرخ تبدیل لید</div>
+                        <div className="text-2xl lg:text-3xl font-black text-[#5C3A19]">۴۵٪</div>
+                        <div className="text-xs text-[#5C3A19] mt-1">افزایش نرخ تبدیل لید</div>
                       </div>
                       <div>
-                        <div className="text-2xl lg:text-3xl font-black text-white">۳.۸x</div>
-                        <div className="text-xs text-slate-400 mt-1">سرعت پیگیری تیم فروش</div>
+                        <div className="text-2xl lg:text-3xl font-black text-[#5C3A19]">۳.۸x</div>
+                        <div className="text-xs text-[#5C3A19] mt-1">سرعت پیگیری تیم فروش</div>
                       </div>
                       <div>
-                        <div className="text-2xl lg:text-3xl font-black text-white">۱۰۰٪</div>
-                        <div className="text-xs text-slate-400 mt-1">شفافیت قرارداد و پورسانت</div>
+                        <div className="text-2xl lg:text-3xl font-black text-[#5C3A19]">۱۰۰٪</div>
+                        <div className="text-xs text-[#5C3A19] mt-1">شفافیت قرارداد و پورسانت</div>
                       </div>
                     </div>
                   </div>
 
                   {/* Hero Image / Card */}
                   <div className="lg:col-span-5">
-                    <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-700/60 bg-[#1E293B] group">
+                    <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-700/60 bg-[#FFFDF9] group">
                       <img 
                         src="/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg" 
                         alt="تیم بازرگانی amirx" 
                         className="w-full h-[400px] object-cover opacity-90 group-hover:scale-105 transition duration-500"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#1E293B] via-[#1E293B]/40 to-transparent flex flex-col justify-end p-8">
-                        <div className="bg-[#1E293B]/90 backdrop-blur-md p-5 rounded-2xl border border-slate-700 space-y-3">
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#FFFDF9] via-[#FFFDF9]/40 to-transparent flex flex-col justify-end p-8">
+                        <div className="bg-[#FFFDF9]/90 backdrop-blur-md p-5 rounded-2xl border border-slate-700 space-y-3">
                           <div className="flex items-center justify-between">
-                            <span className="text-xs font-bold text-[#3B82F6]">نمونه قرارداد فعال</span>
-                            <span className="px-2 py-0.5 rounded bg-[#3B82F6]/20 text-[#1E293B] text-xs font-bold">قرارداد فروش شماره ۱۰۱</span>
+                            <span className="text-xs font-bold text-[#5C3A19]">نمونه قرارداد فعال</span>
+                            <span className="px-2 py-0.5 rounded bg-[#5C3A19]/20 text-[#FFFDF9] text-xs font-bold">قرارداد فروش شماره ۱۰۱</span>
                           </div>
                           <div className="flex items-center justify-between text-sm">
-                            <span className="text-slate-300">شرکت بازرگانی پارس</span>
-                            <span className="font-bold text-white">۴۵,۰۰۰,۰۰۰ تومان</span>
+                            <span className="text-[#5C3A19]">شرکت بازرگانی پارس</span>
+                            <span className="font-bold text-[#5C3A19]">۴۵,۰۰۰,۰۰۰ تومان</span>
                           </div>
-                          <div className="w-full bg-[#1E293B] h-2 rounded-full overflow-hidden">
-                            <div className="bg-[#3B82F6] h-full w-3/4"></div>
+                          <div className="w-full bg-[#FFFDF9] h-2 rounded-full overflow-hidden">
+                            <div className="bg-[#5C3A19] h-full w-3/4"></div>
                           </div>
                         </div>
                       </div>
@@ -315,57 +315,57 @@ export default function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 
-                <div className="bg-[#1E293B] p-6 rounded-3xl border border-[#1E293B] shadow-xl space-y-3">
+                <div className="bg-[#FFFDF9] p-6 rounded-3xl border border-[#FFFDF9] shadow-xl space-y-3">
                   <div className="flex items-center justify-between">
-                    <span className="text-sm font-semibold text-slate-400">کل لیدهای فعال</span>
-                    <div className="w-10 h-10 rounded-xl bg-[#3B82F6]/10 flex items-center justify-center text-[#1E293B]">
+                    <span className="text-sm font-semibold text-[#5C3A19]">کل لیدهای فعال</span>
+                    <div className="w-10 h-10 rounded-xl bg-[#5C3A19]/10 flex items-center justify-center text-[#FFFDF9]">
                       <Users className="w-5 h-5" />
                     </div>
                   </div>
-                  <div className="text-3xl font-black text-white">۵ شرکت</div>
-                  <div className="flex items-center gap-1.5 text-xs text-[#3B82F6] font-semibold">
+                  <div className="text-3xl font-black text-[#5C3A19]">۵ شرکت</div>
+                  <div className="flex items-center gap-1.5 text-xs text-[#5C3A19] font-semibold">
                     <ArrowUpRight className="w-4 h-4" />
                     <span>+۲۲٪ رشد در این ماه</span>
                   </div>
                 </div>
 
-                <div className="bg-[#1E293B] p-6 rounded-3xl border border-[#1E293B] shadow-xl space-y-3">
+                <div className="bg-[#FFFDF9] p-6 rounded-3xl border border-[#FFFDF9] shadow-xl space-y-3">
                   <div className="flex items-center justify-between">
-                    <span className="text-sm font-semibold text-slate-400">قراردادهای بسته شده</span>
-                    <div className="w-10 h-10 rounded-xl bg-[#3B82F6]/10 flex items-center justify-center text-[#1E293B]">
+                    <span className="text-sm font-semibold text-[#5C3A19]">قراردادهای بسته شده</span>
+                    <div className="w-10 h-10 rounded-xl bg-[#5C3A19]/10 flex items-center justify-center text-[#FFFDF9]">
                       <Award className="w-5 h-5" />
                     </div>
                   </div>
-                  <div className="text-3xl font-black text-white">۲۸۵ میلیون</div>
-                  <div className="flex items-center gap-1.5 text-xs text-[#3B82F6] font-semibold">
+                  <div className="text-3xl font-black text-[#5C3A19]">۲۸۵ میلیون</div>
+                  <div className="flex items-center gap-1.5 text-xs text-[#5C3A19] font-semibold">
                     <ArrowUpRight className="w-4 h-4" />
                     <span>ارزش کل قرارداد فروش شماره ۱۰۱ و ۲ دیگر</span>
                   </div>
                 </div>
 
-                <div className="bg-[#1E293B] p-6 rounded-3xl border border-[#1E293B] shadow-xl space-y-3">
+                <div className="bg-[#FFFDF9] p-6 rounded-3xl border border-[#FFFDF9] shadow-xl space-y-3">
                   <div className="flex items-center justify-between">
-                    <span className="text-sm font-semibold text-slate-400">فعالیت‌ها و پیگیری‌ها</span>
-                    <div className="w-10 h-10 rounded-xl bg-[#3B82F6]/10 flex items-center justify-center text-[#1E293B]">
+                    <span className="text-sm font-semibold text-[#5C3A19]">فعالیت‌ها و پیگیری‌ها</span>
+                    <div className="w-10 h-10 rounded-xl bg-[#5C3A19]/10 flex items-center justify-center text-[#FFFDF9]">
                       <PhoneCall className="w-5 h-5" />
                     </div>
                   </div>
-                  <div className="text-3xl font-black text-white">۱۲ مورد</div>
-                  <div className="flex items-center gap-1.5 text-xs text-[#3B82F6] font-semibold">
+                  <div className="text-3xl font-black text-[#5C3A19]">۱۲ مورد</div>
+                  <div className="flex items-center gap-1.5 text-xs text-[#5C3A19] font-semibold">
                     <Clock className="w-4 h-4" />
                     <span>۳ یادآور هوشمند امروز</span>
                   </div>
                 </div>
 
-                <div className="bg-[#1E293B] p-6 rounded-3xl border border-[#1E293B] shadow-xl space-y-3">
+                <div className="bg-[#FFFDF9] p-6 rounded-3xl border border-[#FFFDF9] shadow-xl space-y-3">
                   <div className="flex items-center justify-between">
-                    <span className="text-sm font-semibold text-slate-400">نرخ تبدیل قیف</span>
-                    <div className="w-10 h-10 rounded-xl bg-[#3B82F6]/10 flex items-center justify-center text-[#1E293B]">
+                    <span className="text-sm font-semibold text-[#5C3A19]">نرخ تبدیل قیف</span>
+                    <div className="w-10 h-10 rounded-xl bg-[#5C3A19]/10 flex items-center justify-center text-[#FFFDF9]">
                       <TrendingUp className="w-5 h-5" />
                     </div>
                   </div>
-                  <div className="text-3xl font-black text-white">۳۴.۲٪</div>
-                  <div className="flex items-center gap-1.5 text-xs text-[#3B82F6] font-semibold">
+                  <div className="text-3xl font-black text-[#5C3A19]">۳۴.۲٪</div>
+                  <div className="flex items-center gap-1.5 text-xs text-[#5C3A19] font-semibold">
                     <Sparkles className="w-4 h-4" />
                     <span>بهینه‌شده با هوش تجاری amirx</span>
                   </div>
@@ -378,42 +378,42 @@ export default function App() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
                 
-                <div className="lg:col-span-2 bg-[#1E293B] p-8 rounded-3xl border border-[#1E293B] shadow-xl space-y-6">
+                <div className="lg:col-span-2 bg-[#FFFDF9] p-8 rounded-3xl border border-[#FFFDF9] shadow-xl space-y-6">
                   <div className="flex items-center justify-between">
                     <div>
-                      <h3 className="text-xl font-bold text-white">لید ویژه در حال مذاکره</h3>
-                      <p className="text-sm text-slate-400 mt-1">آخرین وضعیت شرکت بازرگانی پارس</p>
+                      <h3 className="text-xl font-bold text-[#5C3A19]">لید ویژه در حال مذاکره</h3>
+                      <p className="text-sm text-[#5C3A19] mt-1">آخرین وضعیت شرکت بازرگانی پارس</p>
                     </div>
-                    <span className="px-3 py-1 rounded-full bg-[#3B82F6]/20 text-[#1E293B] text-xs font-bold">
+                    <span className="px-3 py-1 rounded-full bg-[#5C3A19]/20 text-[#FFFDF9] text-xs font-bold">
                       مرحله مذاکره تجاری
                     </span>
                   </div>
 
-                  <div className="p-6 rounded-2xl bg-[#1E293B]/80 border border-slate-700/70 space-y-4">
+                  <div className="p-6 rounded-2xl bg-[#FFFDF9]/80 border border-slate-700/70 space-y-4">
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-3">
-                        <div className="w-12 h-12 rounded-xl bg-[#3B82F6] flex items-center justify-center text-white font-bold text-lg">
+                        <div className="w-12 h-12 rounded-xl bg-[#5C3A19] flex items-center justify-center text-white font-bold text-lg">
                           پ
                         </div>
                         <div>
-                          <h4 className="text-lg font-bold text-white">شرکت بازرگانی پارس</h4>
-                          <p className="text-xs text-slate-400">رابط: مهندس رضایی (rezaei@parstrade.co)</p>
+                          <h4 className="text-lg font-bold text-[#5C3A19]">شرکت بازرگانی پارس</h4>
+                          <p className="text-xs text-[#5C3A19]">رابط: مهندس رضایی (rezaei@parstrade.co)</p>
                         </div>
                       </div>
                       <div className="text-end">
-                        <div className="text-lg font-black text-white">۴۵,۰۰۰,۰۰۰ تومان</div>
-                        <div className="text-xs text-[#3B82F6] font-semibold">تلفن: ۰۲۱-۸۸۵۵۴۴۳۳</div>
+                        <div className="text-lg font-black text-[#5C3A19]">۴۵,۰۰۰,۰۰۰ تومان</div>
+                        <div className="text-xs text-[#5C3A19] font-semibold">تلفن: ۰۲۱-۸۸۵۵۴۴۳۳</div>
                       </div>
                     </div>
 
-                    <div className="pt-4 border-t border-slate-700 flex items-center justify-between text-xs text-slate-300">
+                    <div className="pt-4 border-t border-slate-700 flex items-center justify-between text-xs text-[#5C3A19]">
                       <span className="flex items-center gap-1.5">
-                        <CheckCircle2 className="w-4 h-4 text-[#3B82F6]" />
+                        <CheckCircle2 className="w-4 h-4 text-[#5C3A19]" />
                         آخرین پیگیری: تماس تلفنی با موفقیت انجام شد
                       </span>
                       <button 
                         onClick={() => setCurrentTab('pipeline')}
-                        className="text-[#3B82F6] font-bold hover:underline flex items-center gap-1"
+                        className="text-[#5C3A19] font-bold hover:underline flex items-center gap-1"
                       >
                         <span>مدیریت در قیف فروش</span>
                         <ChevronLeft className="w-4 h-4" />
@@ -424,55 +424,55 @@ export default function App() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div 
                       onClick={() => setCurrentTab('training')}
-                      className="p-5 rounded-2xl bg-gradient-to-br from-[#1E293B]/30 to-[#1E293B] border border-[#3B82F6]/30 cursor-pointer hover:border-[#3B82F6]/60 transition group"
+                      className="p-5 rounded-2xl bg-gradient-to-br from-[#FFFDF9]/30 to-[#FFFDF9] border border-[#5C3A19]/30 cursor-pointer hover:border-[#5C3A19]/60 transition group"
                     >
                       <div className="flex items-center justify-between mb-3">
-                        <BookOpen className="w-6 h-6 text-[#3B82F6]" />
-                        <span className="text-xs text-[#1E293B] bg-[#3B82F6]/20 px-2.5 py-1 rounded-full font-bold">پیشنهاد دانشگاه amirx</span>
+                        <BookOpen className="w-6 h-6 text-[#5C3A19]" />
+                        <span className="text-xs text-[#FFFDF9] bg-[#5C3A19]/20 px-2.5 py-1 rounded-full font-bold">پیشنهاد دانشگاه amirx</span>
                       </div>
-                      <h5 className="font-bold text-white group-hover:text-[#3B82F6] transition">تکنیک مذاکره پیشرفته در فروش B2B</h5>
-                      <p className="text-xs text-slate-400 mt-1">مشاهده ویدیو آموزشی ۴۵ دقیقه‌ای دکتر کامران راد</p>
+                      <h5 className="font-bold text-[#5C3A19] group-hover:text-[#5C3A19] transition">تکنیک مذاکره پیشرفته در فروش B2B</h5>
+                      <p className="text-xs text-[#5C3A19] mt-1">مشاهده ویدیو آموزشی ۴۵ دقیقه‌ای دکتر کامران راد</p>
                     </div>
 
                     <div 
                       onClick={() => setCurrentTab('activities')}
-                      className="p-5 rounded-2xl bg-gradient-to-br from-[#1E293B]/30 to-[#1E293B] border border-[#3B82F6]/30 cursor-pointer hover:border-[#3B82F6]/60 transition group"
+                      className="p-5 rounded-2xl bg-gradient-to-br from-[#FFFDF9]/30 to-[#FFFDF9] border border-[#5C3A19]/30 cursor-pointer hover:border-[#5C3A19]/60 transition group"
                     >
                       <div className="flex items-center justify-between mb-3">
-                        <PhoneCall className="w-6 h-6 text-[#3B82F6]" />
-                        <span className="text-xs text-[#1E293B] bg-[#3B82F6]/20 px-2.5 py-1 rounded-full font-bold">یادآور هوشمند</span>
+                        <PhoneCall className="w-6 h-6 text-[#5C3A19]" />
+                        <span className="text-xs text-[#FFFDF9] bg-[#5C3A19]/20 px-2.5 py-1 rounded-full font-bold">یادآور هوشمند</span>
                       </div>
-                      <h5 className="font-bold text-white group-hover:text-[#3B82F6] transition">ثبت گزارش تماس و پیگیری جدید</h5>
-                      <p className="text-xs text-slate-400 mt-1">ثبت وضعیت و تعیین تاریخ یادآور تماس بعدی با لیدها</p>
+                      <h5 className="font-bold text-[#5C3A19] group-hover:text-[#5C3A19] transition">ثبت گزارش تماس و پیگیری جدید</h5>
+                      <p className="text-xs text-[#5C3A19] mt-1">ثبت وضعیت و تعیین تاریخ یادآور تماس بعدی با لیدها</p>
                     </div>
                   </div>
 
                 </div>
 
                 {/* FAQ & System Features */}
-                <div className="bg-[#1E293B] p-8 rounded-3xl border border-[#1E293B] shadow-xl space-y-6">
-                  <h3 className="text-xl font-bold text-white">سوالات متداول مدیران</h3>
+                <div className="bg-[#FFFDF9] p-8 rounded-3xl border border-[#FFFDF9] shadow-xl space-y-6">
+                  <h3 className="text-xl font-bold text-[#5C3A19]">سوالات متداول مدیران</h3>
                   
                   <div className="space-y-4 text-sm">
-                    <div className="p-4 rounded-2xl bg-[#1E293B]/60 border border-slate-700/60 space-y-2">
-                      <h5 className="font-bold text-white">چگونه لیدها را از فایل اکسل وارد کنیم؟</h5>
-                      <p className="text-xs text-slate-400 leading-relaxed">سامانه amirx امکان ایمپورت سریع اطلاعات مشتریان عمده و سازمان‌ها را از طریق فایل CSV و اکسل فراهم کرده است.</p>
+                    <div className="p-4 rounded-2xl bg-[#FFFDF9]/60 border border-slate-700/60 space-y-2">
+                      <h5 className="font-bold text-[#5C3A19]">چگونه لیدها را از فایل اکسل وارد کنیم؟</h5>
+                      <p className="text-xs text-[#5C3A19] leading-relaxed">سامانه amirx امکان ایمپورت سریع اطلاعات مشتریان عمده و سازمان‌ها را از طریق فایل CSV و اکسل فراهم کرده است.</p>
                     </div>
 
-                    <div className="p-4 rounded-2xl bg-[#1E293B]/60 border border-slate-700/60 space-y-2">
-                      <h5 className="font-bold text-white">محاسبه پورسانت تیم فروش چگونه انجام می‌شود؟</h5>
-                      <p className="text-xs text-slate-400 leading-relaxed">با تبدیل مرحله لید به قرارداد فروش (مثل قرارداد فروش شماره ۱۰۱)، پورسانت بازاریاب به صورت خودکار محاسبه و ثبت می‌گردد.</p>
+                    <div className="p-4 rounded-2xl bg-[#FFFDF9]/60 border border-slate-700/60 space-y-2">
+                      <h5 className="font-bold text-[#5C3A19]">محاسبه پورسانت تیم فروش چگونه انجام می‌شود؟</h5>
+                      <p className="text-xs text-[#5C3A19] leading-relaxed">با تبدیل مرحله لید به قرارداد فروش (مثل قرارداد فروش شماره ۱۰۱)، پورسانت بازاریاب به صورت خودکار محاسبه و ثبت می‌گردد.</p>
                     </div>
 
-                    <div className="p-4 rounded-2xl bg-[#1E293B]/60 border border-slate-700/60 space-y-2">
-                      <h5 className="font-bold text-white">تفاوت پلن پایه با سازمانی چیست؟</h5>
-                      <p className="text-xs text-slate-400 leading-relaxed">پلن سازمانی دسترسی کامل به مدیریت چندسطحی تیم، اتصال به API و مشاور اختصاصی فروش را به همراه دارد.</p>
+                    <div className="p-4 rounded-2xl bg-[#FFFDF9]/60 border border-slate-700/60 space-y-2">
+                      <h5 className="font-bold text-[#5C3A19]">تفاوت پلن پایه با سازمانی چیست؟</h5>
+                      <p className="text-xs text-[#5C3A19] leading-relaxed">پلن سازمانی دسترسی کامل به مدیریت چندسطحی تیم، اتصال به API و مشاور اختصاصی فروش را به همراه دارد.</p>
                     </div>
                   </div>
 
                   <button 
                     onClick={() => setCurrentTab('pricing')}
-                    className="w-full py-3.5 bg-[#1E293B] hover:bg-slate-700 text-[#3B82F6] font-bold rounded-xl border border-slate-700 text-center transition block"
+                    className="w-full py-3.5 bg-[#FFFDF9] hover:bg-slate-700 text-[#5C3A19] font-bold rounded-xl border border-slate-700 text-center transition block"
                   >
                     مشاهده تمام تعرفه‌ها و خرید پلن
                   </button>
@@ -490,13 +490,13 @@ export default function App() {
             
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div>
-                <h2 className="text-3xl font-black text-white">قیف فروش و مدیریت لیدها</h2>
-                <p className="text-sm text-slate-400 mt-1">مدیریت مراحل جذب تا بسته‌شدن قراردادهای تجاری B2B</p>
+                <h2 className="text-3xl font-black text-[#5C3A19]">قیف فروش و مدیریت لیدها</h2>
+                <p className="text-sm text-[#5C3A19] mt-1">مدیریت مراحل جذب تا بسته‌شدن قراردادهای تجاری B2B</p>
               </div>
 
               <button 
                 onClick={() => setShowLeadModal(true)}
-                className="px-6 py-3 bg-[#3B82F6] hover:bg-[#3B82F6] text-white font-bold rounded-2xl shadow-lg shadow-[#3B82F6]/25 flex items-center gap-2 transition"
+                className="px-6 py-3 bg-[#5C3A19] hover:bg-[#5C3A19] text-white font-bold rounded-2xl shadow-lg shadow-[#5C3A19]/25 flex items-center gap-2 transition"
               >
                 <Plus className="w-5 h-5" />
                 <span>افزودن لید جدید</span>
@@ -507,32 +507,32 @@ export default function App() {
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
               
               {/* Stage 1: New */}
-              <div className="bg-[#1E293B] rounded-3xl border border-[#1E293B] p-5 space-y-4">
-                <div className="flex items-center justify-between pb-3 border-b border-[#1E293B]">
+              <div className="bg-[#FFFDF9] rounded-3xl border border-[#FFFDF9] p-5 space-y-4">
+                <div className="flex items-center justify-between pb-3 border-b border-[#FFFDF9]">
                   <div className="flex items-center gap-2">
-                    <div className="w-3 h-3 rounded-full bg-[#3B82F6]"></div>
-                    <span className="font-bold text-white text-sm">لیدهای جدید (New)</span>
+                    <div className="w-3 h-3 rounded-full bg-[#5C3A19]"></div>
+                    <span className="font-bold text-[#5C3A19] text-sm">لیدهای جدید (New)</span>
                   </div>
-                  <span className="px-2.5 py-0.5 rounded-full bg-[#3B82F6]/20 text-[#1E293B] text-xs font-bold">
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#5C3A19]/20 text-[#FFFDF9] text-xs font-bold">
                     {leads.filter((l: any) => l.stage === 'new').length}
                   </span>
                 </div>
 
                 <div className="space-y-3">
                   {leads.filter((l: any) => l.stage === 'new').map((lead: any, idx: number) => (
-                    <div key={idx} className="bg-[#1E293B]/90 p-4 rounded-2xl border border-slate-700/80 space-y-3 shadow-md">
+                    <div key={idx} className="bg-[#FFFDF9]/90 p-4 rounded-2xl border border-slate-700/80 space-y-3 shadow-md">
                       <div className="flex items-center justify-between">
-                        <span className="font-bold text-white text-sm">{lead.company}</span>
-                        <span className="text-xs font-black text-[#3B82F6]">{(lead.value / 1000000).toLocaleString('fa-IR')} م</span>
+                        <span className="font-bold text-[#5C3A19] text-sm">{lead.company}</span>
+                        <span className="text-xs font-black text-[#5C3A19]">{(lead.value / 1000000).toLocaleString('fa-IR')} م</span>
                       </div>
-                      <p className="text-xs text-slate-300">رابط: {lead.contactName}</p>
-                      <p className="text-xs text-slate-400">{lead.phone}</p>
+                      <p className="text-xs text-[#5C3A19]">رابط: {lead.contactName}</p>
+                      <p className="text-xs text-[#5C3A19]">{lead.phone}</p>
                       
                       <div className="pt-2 border-t border-slate-700 flex items-center justify-between text-xs">
                         <span className="text-slate-500">مرحله اولیه</span>
                         <button 
                           onClick={() => handleUpdateLeadStage(lead.id || lead._id, 'negotiation')}
-                          className="text-[#3B82F6] font-bold hover:underline"
+                          className="text-[#5C3A19] font-bold hover:underline"
                         >
                           انتقال به مذاکره &larr;
                         </button>
@@ -546,37 +546,37 @@ export default function App() {
               </div>
 
               {/* Stage 2: Negotiation */}
-              <div className="bg-[#1E293B] rounded-3xl border border-[#1E293B] p-5 space-y-4">
-                <div className="flex items-center justify-between pb-3 border-b border-[#1E293B]">
+              <div className="bg-[#FFFDF9] rounded-3xl border border-[#FFFDF9] p-5 space-y-4">
+                <div className="flex items-center justify-between pb-3 border-b border-[#FFFDF9]">
                   <div className="flex items-center gap-2">
-                    <div className="w-3 h-3 rounded-full bg-[#3B82F6]"></div>
-                    <span className="font-bold text-white text-sm">در حال مذاکره (Negotiation)</span>
+                    <div className="w-3 h-3 rounded-full bg-[#5C3A19]"></div>
+                    <span className="font-bold text-[#5C3A19] text-sm">در حال مذاکره (Negotiation)</span>
                   </div>
-                  <span className="px-2.5 py-0.5 rounded-full bg-[#3B82F6]/20 text-[#1E293B] text-xs font-bold">
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#5C3A19]/20 text-[#FFFDF9] text-xs font-bold">
                     {leads.filter((l: any) => l.stage === 'negotiation').length}
                   </span>
                 </div>
 
                 <div className="space-y-3">
                   {leads.filter((l: any) => l.stage === 'negotiation').map((lead: any, idx: number) => (
-                    <div key={idx} className="bg-[#1E293B]/90 p-4 rounded-2xl border border-slate-700/80 space-y-3 shadow-md">
+                    <div key={idx} className="bg-[#FFFDF9]/90 p-4 rounded-2xl border border-slate-700/80 space-y-3 shadow-md">
                       <div className="flex items-center justify-between">
-                        <span className="font-bold text-white text-sm">{lead.company}</span>
-                        <span className="text-xs font-black text-[#3B82F6]">{(lead.value / 1000000).toLocaleString('fa-IR')} م</span>
+                        <span className="font-bold text-[#5C3A19] text-sm">{lead.company}</span>
+                        <span className="text-xs font-black text-[#5C3A19]">{(lead.value / 1000000).toLocaleString('fa-IR')} م</span>
                       </div>
-                      <p className="text-xs text-slate-300">رابط: {lead.contactName}</p>
-                      <p className="text-xs text-slate-400">{lead.phone}</p>
+                      <p className="text-xs text-[#5C3A19]">رابط: {lead.contactName}</p>
+                      <p className="text-xs text-[#5C3A19]">{lead.phone}</p>
                       
                       <div className="pt-2 border-t border-slate-700 flex items-center justify-between text-xs">
                         <button 
                           onClick={() => handleUpdateLeadStage(lead.id || lead._id, 'new')}
-                          className="text-slate-400 hover:text-white"
+                          className="text-[#5C3A19] hover:text-white"
                         >
                           &rarr; برگشت
                         </button>
                         <button 
                           onClick={() => handleUpdateLeadStage(lead.id || lead._id, 'contract')}
-                          className="text-[#3B82F6] font-bold hover:underline"
+                          className="text-[#5C3A19] font-bold hover:underline"
                         >
                           صدور قرارداد &larr;
                         </button>
@@ -590,35 +590,35 @@ export default function App() {
               </div>
 
               {/* Stage 3: Contract */}
-              <div className="bg-[#1E293B] rounded-3xl border border-[#1E293B] p-5 space-y-4">
-                <div className="flex items-center justify-between pb-3 border-b border-[#1E293B]">
+              <div className="bg-[#FFFDF9] rounded-3xl border border-[#FFFDF9] p-5 space-y-4">
+                <div className="flex items-center justify-between pb-3 border-b border-[#FFFDF9]">
                   <div className="flex items-center gap-2">
-                    <div className="w-3 h-3 rounded-full bg-[#3B82F6]"></div>
-                    <span className="font-bold text-white text-sm">ثبت قرارداد (Contract)</span>
+                    <div className="w-3 h-3 rounded-full bg-[#5C3A19]"></div>
+                    <span className="font-bold text-[#5C3A19] text-sm">ثبت قرارداد (Contract)</span>
                   </div>
-                  <span className="px-2.5 py-0.5 rounded-full bg-[#3B82F6]/20 text-[#1E293B] text-xs font-bold">
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#5C3A19]/20 text-[#FFFDF9] text-xs font-bold">
                     {leads.filter((l: any) => l.stage === 'contract').length}
                   </span>
                 </div>
 
                 <div className="space-y-3">
                   {leads.filter((l: any) => l.stage === 'contract').map((lead: any, idx: number) => (
-                    <div key={idx} className="bg-[#1E293B]/90 p-4 rounded-2xl border border-slate-700/80 space-y-3 shadow-md">
+                    <div key={idx} className="bg-[#FFFDF9]/90 p-4 rounded-2xl border border-slate-700/80 space-y-3 shadow-md">
                       <div className="flex items-center justify-between">
-                        <span className="font-bold text-white text-sm">{lead.company}</span>
-                        <span className="text-xs font-black text-[#3B82F6]">{(lead.value / 1000000).toLocaleString('fa-IR')} م</span>
+                        <span className="font-bold text-[#5C3A19] text-sm">{lead.company}</span>
+                        <span className="text-xs font-black text-[#5C3A19]">{(lead.value / 1000000).toLocaleString('fa-IR')} م</span>
                       </div>
-                      <p className="text-xs text-slate-300">رابط: {lead.contactName}</p>
-                      <div className="p-2 rounded bg-[#1E293B]/40 border border-[#3B82F6]/30 text-xs text-[#3B82F6] flex items-center gap-1.5">
-                        <CheckCircle2 className="w-4 h-4 shrink-0 text-[#3B82F6]" />
+                      <p className="text-xs text-[#5C3A19]">رابط: {lead.contactName}</p>
+                      <div className="p-2 rounded bg-[#FFFDF9]/40 border border-[#5C3A19]/30 text-xs text-[#5C3A19] flex items-center gap-1.5">
+                        <CheckCircle2 className="w-4 h-4 shrink-0 text-[#5C3A19]" />
                         <span>قرارداد فروش شماره ۱۰۱ فعال شد</span>
                       </div>
                       
                       <div className="pt-2 border-t border-slate-700 flex items-center justify-between text-xs">
-                        <span className="text-slate-400">پورسانت محاسبه شد</span>
+                        <span className="text-[#5C3A19]">پورسانت محاسبه شد</span>
                         <button 
                           onClick={() => handleUpdateLeadStage(lead.id || lead._id, 'closed')}
-                          className="text-[#3B82F6] font-bold hover:underline"
+                          className="text-[#5C3A19] font-bold hover:underline"
                         >
                           تکمیل و بستن &larr;
                         </button>
@@ -632,26 +632,26 @@ export default function App() {
               </div>
 
               {/* Stage 4: Closed */}
-              <div className="bg-[#1E293B] rounded-3xl border border-[#1E293B] p-5 space-y-4">
-                <div className="flex items-center justify-between pb-3 border-b border-[#1E293B]">
+              <div className="bg-[#FFFDF9] rounded-3xl border border-[#FFFDF9] p-5 space-y-4">
+                <div className="flex items-center justify-between pb-3 border-b border-[#FFFDF9]">
                   <div className="flex items-center gap-2">
-                    <div className="w-3 h-3 rounded-full bg-[#3B82F6]"></div>
-                    <span className="font-bold text-white text-sm">بسته‌شده (Closed)</span>
+                    <div className="w-3 h-3 rounded-full bg-[#5C3A19]"></div>
+                    <span className="font-bold text-[#5C3A19] text-sm">بسته‌شده (Closed)</span>
                   </div>
-                  <span className="px-2.5 py-0.5 rounded-full bg-[#3B82F6]/20 text-[#1E293B] text-xs font-bold">
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#5C3A19]/20 text-[#FFFDF9] text-xs font-bold">
                     {leads.filter((l: any) => l.stage === 'closed').length}
                   </span>
                 </div>
 
                 <div className="space-y-3">
                   {leads.filter((l: any) => l.stage === 'closed').map((lead: any, idx: number) => (
-                    <div key={idx} className="bg-[#1E293B]/90 p-4 rounded-2xl border border-slate-700/80 space-y-3 shadow-md">
+                    <div key={idx} className="bg-[#FFFDF9]/90 p-4 rounded-2xl border border-slate-700/80 space-y-3 shadow-md">
                       <div className="flex items-center justify-between">
-                        <span className="font-bold text-white text-sm">{lead.company}</span>
-                        <span className="text-xs font-black text-[#3B82F6]">{(lead.value / 1000000).toLocaleString('fa-IR')} م</span>
+                        <span className="font-bold text-[#5C3A19] text-sm">{lead.company}</span>
+                        <span className="text-xs font-black text-[#5C3A19]">{(lead.value / 1000000).toLocaleString('fa-IR')} م</span>
                       </div>
-                      <p className="text-xs text-slate-300">رابط: {lead.contactName}</p>
-                      <div className="text-xs text-[#3B82F6] font-bold flex items-center gap-1">
+                      <p className="text-xs text-[#5C3A19]">رابط: {lead.contactName}</p>
+                      <div className="text-xs text-[#5C3A19] font-bold flex items-center gap-1">
                         <Award className="w-4 h-4" />
                         <span>موفقیت‌آمیز و تسویه شده</span>
                       </div>
@@ -671,13 +671,13 @@ export default function App() {
             
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div>
-                <h2 className="text-3xl font-black text-white">ثبت فعالیت‌ها و یادآور هوشمند</h2>
-                <p className="text-sm text-slate-400 mt-1">گزارش تماس‌های بازاریابی، جلسات دمو و برنامه‌ریزی پیگیری‌ها</p>
+                <h2 className="text-3xl font-black text-[#5C3A19]">ثبت فعالیت‌ها و یادآور هوشمند</h2>
+                <p className="text-sm text-[#5C3A19] mt-1">گزارش تماس‌های بازاریابی، جلسات دمو و برنامه‌ریزی پیگیری‌ها</p>
               </div>
 
               <button 
                 onClick={() => setShowActivityModal(true)}
-                className="px-6 py-3 bg-[#3B82F6] hover:bg-[#3B82F6] text-white font-bold rounded-2xl shadow-lg shadow-[#3B82F6]/25 flex items-center gap-2 transition"
+                className="px-6 py-3 bg-[#5C3A19] hover:bg-[#5C3A19] text-white font-bold rounded-2xl shadow-lg shadow-[#5C3A19]/25 flex items-center gap-2 transition"
               >
                 <Plus className="w-5 h-5" />
                 <span>ثبت فعالیت جدید</span>
@@ -689,25 +689,25 @@ export default function App() {
               
               <div className="md:col-span-2 space-y-4">
                 {activities.map((act: any, idx: number) => (
-                  <div key={idx} className="bg-[#1E293B] p-6 rounded-3xl border border-[#1E293B] shadow-xl flex items-start justify-between gap-4">
+                  <div key={idx} className="bg-[#FFFDF9] p-6 rounded-3xl border border-[#FFFDF9] shadow-xl flex items-start justify-between gap-4">
                     <div className="flex items-start gap-4">
-                      <div className="w-12 h-12 rounded-2xl bg-[#3B82F6]/10 flex items-center justify-center text-[#1E293B] shrink-0 mt-1">
+                      <div className="w-12 h-12 rounded-2xl bg-[#5C3A19]/10 flex items-center justify-center text-[#FFFDF9] shrink-0 mt-1">
                         <PhoneCall className="w-6 h-6" />
                       </div>
                       <div className="space-y-1.5">
                         <div className="flex items-center gap-3">
-                          <h4 className="font-bold text-white text-base">{act.title}</h4>
-                          <span className="px-2.5 py-0.5 rounded-full bg-[#3B82F6]/20 text-[#1E293B] text-xs font-bold">
+                          <h4 className="font-bold text-[#5C3A19] text-base">{act.title}</h4>
+                          <span className="px-2.5 py-0.5 rounded-full bg-[#5C3A19]/20 text-[#FFFDF9] text-xs font-bold">
                             {act.leadName || 'شرکت بازرگانی پارس'}
                           </span>
                         </div>
-                        <p className="text-xs text-slate-400">{act.notes || 'گزارش تماس تلفنی و مذاکره برای تمدید قرارداد سالانه.'}</p>
+                        <p className="text-xs text-[#5C3A19]">{act.notes || 'گزارش تماس تلفنی و مذاکره برای تمدید قرارداد سالانه.'}</p>
                         <div className="flex items-center gap-4 pt-2 text-xs text-slate-500">
                           <span className="flex items-center gap-1">
-                            <Clock className="w-3.5 h-3.5 text-[#3B82F6]" />
+                            <Clock className="w-3.5 h-3.5 text-[#5C3A19]" />
                             {act.date}
                           </span>
-                          <span className="flex items-center gap-1 text-[#3B82F6] font-semibold">
+                          <span className="flex items-center gap-1 text-[#5C3A19] font-semibold">
                             <CheckCircle2 className="w-3.5 h-3.5" />
                             انجام شده
                           </span>
@@ -719,38 +719,38 @@ export default function App() {
               </div>
 
               {/* Sidebar Reminder Box */}
-              <div className="bg-[#1E293B] p-6 rounded-3xl border border-[#1E293B] shadow-xl space-y-6">
+              <div className="bg-[#FFFDF9] p-6 rounded-3xl border border-[#FFFDF9] shadow-xl space-y-6">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-[#3B82F6]/10 flex items-center justify-center text-[#1E293B]">
+                  <div className="w-10 h-10 rounded-xl bg-[#5C3A19]/10 flex items-center justify-center text-[#FFFDF9]">
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-white">یادآورهای امروز</h3>
-                    <p className="text-xs text-slate-400">۳ پیگیری مهم در صف انتظار</p>
+                    <h3 className="font-bold text-[#5C3A19]">یادآورهای امروز</h3>
+                    <p className="text-xs text-[#5C3A19]">۳ پیگیری مهم در صف انتظار</p>
                   </div>
                 </div>
 
                 <div className="space-y-3 text-sm">
-                  <div className="p-4 rounded-2xl bg-[#1E293B]/80 border border-slate-700/70 space-y-2">
-                    <div className="flex items-center justify-between text-xs font-bold text-[#3B82F6]">
+                  <div className="p-4 rounded-2xl bg-[#FFFDF9]/80 border border-slate-700/70 space-y-2">
+                    <div className="flex items-center justify-between text-xs font-bold text-[#5C3A19]">
                       <span>ساعت ۱۱:۳۰</span>
                       <span>تماس تلفنی</span>
                     </div>
-                    <p className="font-bold text-white text-xs">پیگیری پیش‌فاکتور شرکت بازرگانی پارس</p>
+                    <p className="font-bold text-[#5C3A19] text-xs">پیگیری پیش‌فاکتور شرکت بازرگانی پارس</p>
                   </div>
 
-                  <div className="p-4 rounded-2xl bg-[#1E293B]/80 border border-slate-700/70 space-y-2">
-                    <div className="flex items-center justify-between text-xs font-bold text-[#3B82F6]">
+                  <div className="p-4 rounded-2xl bg-[#FFFDF9]/80 border border-slate-700/70 space-y-2">
+                    <div className="flex items-center justify-between text-xs font-bold text-[#5C3A19]">
                       <span>ساعت ۱۶:۰۰</span>
                       <span>جلسه آنلاین</span>
                     </div>
-                    <p className="font-bold text-white text-xs">دمو نرم‌افزار برای فن‌آوران نوین آرمان</p>
+                    <p className="font-bold text-[#5C3A19] text-xs">دمو نرم‌افزار برای فن‌آوران نوین آرمان</p>
                   </div>
                 </div>
 
                 <button 
                   onClick={() => setShowActivityModal(true)}
-                  className="w-full py-3 bg-[#3B82F6] hover:bg-[#3B82F6] text-white font-bold rounded-xl text-center text-sm transition shadow-lg shadow-[#3B82F6]/20"
+                  className="w-full py-3 bg-[#5C3A19] hover:bg-[#5C3A19] text-white font-bold rounded-xl text-center text-sm transition shadow-lg shadow-[#5C3A19]/20"
                 >
                   تعیین یادآور جدید
                 </button>
@@ -767,47 +767,47 @@ export default function App() {
             
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div>
-                <h2 className="text-3xl font-black text-white">دانشگاه آموزشی فروش و مذاکره</h2>
-                <p className="text-sm text-slate-400 mt-1">ویدیوها و پادکست‌های تخصصی ارتقای نرخ تبدیل و متقاعدسازی مشتریان B2B</p>
+                <h2 className="text-3xl font-black text-[#5C3A19]">دانشگاه آموزشی فروش و مذاکره</h2>
+                <p className="text-sm text-[#5C3A19] mt-1">ویدیوها و پادکست‌های تخصصی ارتقای نرخ تبدیل و متقاعدسازی مشتریان B2B</p>
               </div>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
               {courses.map((course: any, idx: number) => (
-                <div key={idx} className="bg-[#1E293B] rounded-3xl border border-[#1E293B] shadow-xl overflow-hidden flex flex-col justify-between group">
+                <div key={idx} className="bg-[#FFFDF9] rounded-3xl border border-[#FFFDF9] shadow-xl overflow-hidden flex flex-col justify-between group">
                   <div className="p-8 space-y-4">
                     <div className="flex items-center justify-between">
-                      <span className="px-3 py-1 rounded-full bg-[#3B82F6]/20 text-[#1E293B] text-xs font-bold">
+                      <span className="px-3 py-1 rounded-full bg-[#5C3A19]/20 text-[#FFFDF9] text-xs font-bold">
                         {course.category}
                       </span>
-                      <span className="text-xs text-slate-400 flex items-center gap-1">
+                      <span className="text-xs text-[#5C3A19] flex items-center gap-1">
                         <Clock className="w-4 h-4 text-slate-500" />
                         {course.duration}
                       </span>
                     </div>
 
-                    <h3 className="text-xl font-bold text-white group-hover:text-[#3B82F6] transition">
+                    <h3 className="text-xl font-bold text-[#5C3A19] group-hover:text-[#5C3A19] transition">
                       {course.title}
                     </h3>
 
-                    <p className="text-sm text-slate-300 leading-relaxed">
+                    <p className="text-sm text-[#5C3A19] leading-relaxed">
                       {course.description}
                     </p>
 
-                    <div className="text-xs text-slate-400 pt-2">
-                      مدرس: <span className="text-white font-bold">{course.instructor}</span>
+                    <div className="text-xs text-[#5C3A19] pt-2">
+                      مدرس: <span className="text-[#5C3A19] font-bold">{course.instructor}</span>
                     </div>
                   </div>
 
-                  <div className="p-6 bg-[#1E293B]/80 border-t border-[#1E293B] flex items-center justify-between">
-                    <span className="text-xs text-slate-400 flex items-center gap-1.5">
-                      <Users className="w-4 h-4 text-[#3B82F6]" />
+                  <div className="p-6 bg-[#FFFDF9]/80 border-t border-[#FFFDF9] flex items-center justify-between">
+                    <span className="text-xs text-[#5C3A19] flex items-center gap-1.5">
+                      <Users className="w-4 h-4 text-[#5C3A19]" />
                       {course.views} بازدید مدیران فروش
                     </span>
 
                     <button 
                       onClick={() => showToast(`درحال پخش ویدیو: ${course.title}`)}
-                      className="px-5 py-2.5 bg-[#3B82F6] hover:bg-[#3B82F6] text-white font-bold rounded-xl text-xs flex items-center gap-2 shadow-md transition"
+                      className="px-5 py-2.5 bg-[#5C3A19] hover:bg-[#5C3A19] text-white font-bold rounded-xl text-xs flex items-center gap-2 shadow-md transition"
                     >
                       <Play className="w-4 h-4 fill-current" />
                       <span>تماشای آموزش</span>
@@ -825,8 +825,8 @@ export default function App() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
             
             <div className="text-center max-w-3xl mx-auto space-y-4">
-              <h2 className="text-4xl font-black text-white">تعرفه‌ها و پلن‌های اشتراک amirx</h2>
-              <p className="text-slate-300 text-base">
+              <h2 className="text-4xl font-black text-[#5C3A19]">تعرفه‌ها و پلن‌های اشتراک amirx</h2>
+              <p className="text-[#5C3A19] text-base">
                 با انتخاب پلن مناسب، سیستم‌سازی قیف فروش و مدیریت لیدهای سازمان خود را با بالاترین بهره‌وری آغاز کنید.
               </p>
             </div>
@@ -835,36 +835,36 @@ export default function App() {
               {plans.map((plan: Plan) => (
                 <div 
                   key={plan.id}
-                  className={`bg-[#1E293B] rounded-3xl p-8 border shadow-xl flex flex-col justify-between relative ${
-                    plan.recommended ? 'border-[#3B82F6] ring-2 ring-[#3B82F6]/20' : 'border-[#1E293B]'
+                  className={`bg-[#FFFDF9] rounded-3xl p-8 border shadow-xl flex flex-col justify-between relative ${
+                    plan.recommended ? 'border-[#5C3A19] ring-2 ring-[#5C3A19]/20' : 'border-[#FFFDF9]'
                   }`}
                 >
                   {plan.recommended && (
-                    <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#3B82F6] text-white px-4 py-1 rounded-full text-xs font-bold shadow-lg">
+                    <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#5C3A19] text-white px-4 py-1 rounded-full text-xs font-bold shadow-lg">
                       پیشنهاد ویژه مدیران فروش
                     </div>
                   )}
 
                   <div className="space-y-6">
                     <div>
-                      <h3 className="text-2xl font-black text-white">{plan.name}</h3>
+                      <h3 className="text-2xl font-black text-[#5C3A19]">{plan.name}</h3>
                       <div className="mt-4 flex items-baseline gap-2">
-                        <span className="text-4xl font-black text-white">{(plan.price / 1000).toLocaleString('fa-IR')}</span>
-                        <span className="text-xs text-slate-400">هزار تومان / {plan.period}</span>
+                        <span className="text-4xl font-black text-[#5C3A19]">{(plan.price / 1000).toLocaleString('fa-IR')}</span>
+                        <span className="text-xs text-[#5C3A19]">هزار تومان / {plan.period}</span>
                       </div>
                     </div>
 
-                    <ul className="space-y-3.5 text-sm text-slate-300 border-t border-[#1E293B] pt-6">
+                    <ul className="space-y-3.5 text-sm text-[#5C3A19] border-t border-[#FFFDF9] pt-6">
                       {plan.features.map((feat, idx) => (
                         <li key={idx} className="flex items-center gap-3">
-                          <Check className="w-5 h-5 text-[#3B82F6] shrink-0" />
+                          <Check className="w-5 h-5 text-[#5C3A19] shrink-0" />
                           <span>{feat}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
 
-                  <div className="pt-8 mt-8 border-t border-[#1E293B]">
+                  <div className="pt-8 mt-8 border-t border-[#FFFDF9]">
                     <button 
                       onClick={() => {
                         if (!currentUser) {
@@ -875,8 +875,8 @@ export default function App() {
                       }}
                       className={`w-full py-4 rounded-2xl font-bold text-center transition shadow-lg ${
                         plan.recommended 
-                          ? 'bg-[#3B82F6] hover:bg-[#3B82F6] text-white shadow-[#3B82F6]/30' 
-                          : 'bg-[#1E293B] hover:bg-slate-700 text-slate-200 border border-slate-700'
+                          ? 'bg-[#5C3A19] hover:bg-[#5C3A19] text-white shadow-[#5C3A19]/30' 
+                          : 'bg-[#FFFDF9] hover:bg-slate-700 text-[#5C3A19] border border-slate-700'
                       }`}
                     >
                       ثبت درخواست خرید
@@ -897,46 +897,46 @@ export default function App() {
       {/* Modals */}
       {showLeadModal && (
         <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-[#1E293B] border border-[#1E293B] rounded-3xl max-w-lg w-full p-8 shadow-2xl space-y-6" dir="rtl">
-            <div className="flex items-center justify-between pb-4 border-b border-[#1E293B]">
-              <h3 className="text-xl font-bold text-white">افزودن لید تجاری جدید</h3>
-              <button onClick={() => setShowLeadModal(false)} className="text-slate-400 hover:text-white">
+          <div className="bg-[#FFFDF9] border border-[#FFFDF9] rounded-3xl max-w-lg w-full p-8 shadow-2xl space-y-6" dir="rtl">
+            <div className="flex items-center justify-between pb-4 border-b border-[#FFFDF9]">
+              <h3 className="text-xl font-bold text-[#5C3A19]">افزودن لید تجاری جدید</h3>
+              <button onClick={() => setShowLeadModal(false)} className="text-[#5C3A19] hover:text-white">
                 <X className="w-6 h-6" />
               </button>
             </div>
 
             <form onSubmit={handleAddLead} className="space-y-4">
               <div>
-                <label className="block text-xs font-bold text-slate-300 mb-1.5">نام شرکت بازرگانی</label>
+                <label className="block text-xs font-bold text-[#5C3A19] mb-1.5">نام شرکت بازرگانی</label>
                 <input 
                   type="text" 
                   value={newLead.company} 
                   onChange={(e) => setNewLead({...newLead, company: e.target.value})}
                   placeholder="مثال: شرکت بازرگانی پارس"
-                  className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#3B82F6]"
+                  className="w-full bg-[#FFFDF9] border border-slate-700 rounded-xl px-4 py-3 text-[#5C3A19] text-sm focus:outline-none focus:border-[#5C3A19]"
                   required
                 />
               </div>
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-bold text-slate-300 mb-1.5">شخص رابط / مدیر</label>
+                  <label className="block text-xs font-bold text-[#5C3A19] mb-1.5">شخص رابط / مدیر</label>
                   <input 
                     type="text" 
                     value={newLead.contactName} 
                     onChange={(e) => setNewLead({...newLead, contactName: e.target.value})}
                     placeholder="مثال: مهندس رضایی"
-                    className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#FFFDF9] border border-slate-700 rounded-xl px-4 py-3 text-[#5C3A19] text-sm focus:outline-none focus:border-[#5C3A19]"
                     required
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-bold text-slate-300 mb-1.5">ارزش تخمینی (تومان)</label>
+                  <label className="block text-xs font-bold text-[#5C3A19] mb-1.5">ارزش تخمینی (تومان)</label>
                   <input 
                     type="number" 
                     value={newLead.value} 
                     onChange={(e) => setNewLead({...newLead, value: Number(e.target.value)})}
-                    className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#FFFDF9] border border-slate-700 rounded-xl px-4 py-3 text-[#5C3A19] text-sm focus:outline-none focus:border-[#5C3A19]"
                     required
                   />
                 </div>
@@ -944,23 +944,23 @@ export default function App() {
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-bold text-slate-300 mb-1.5">شماره تماس</label>
+                  <label className="block text-xs font-bold text-[#5C3A19] mb-1.5">شماره تماس</label>
                   <input 
                     type="text" 
                     value={newLead.phone} 
                     onChange={(e) => setNewLead({...newLead, phone: e.target.value})}
                     placeholder="۰۲۱-۸۸۵۵۴۴۳۳"
-                    className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#FFFDF9] border border-slate-700 rounded-xl px-4 py-3 text-[#5C3A19] text-sm focus:outline-none focus:border-[#5C3A19]"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-bold text-slate-300 mb-1.5">ایمیل سازمانی</label>
+                  <label className="block text-xs font-bold text-[#5C3A19] mb-1.5">ایمیل سازمانی</label>
                   <input 
                     type="email" 
                     value={newLead.email} 
                     onChange={(e) => setNewLead({...newLead, email: e.target.value})}
                     placeholder="info@company.ir"
-                    className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#3B82F6]"
+                    className="w-full bg-[#FFFDF9] border border-slate-700 rounded-xl px-4 py-3 text-[#5C3A19] text-sm focus:outline-none focus:border-[#5C3A19]"
                   />
                 </div>
               </div>
@@ -969,13 +969,13 @@ export default function App() {
                 <button 
                   type="button" 
                   onClick={() => setShowLeadModal(false)}
-                  className="px-5 py-3 rounded-xl bg-[#1E293B] text-slate-300 text-sm font-bold hover:bg-slate-700 transition"
+                  className="px-5 py-3 rounded-xl bg-[#FFFDF9] text-[#5C3A19] text-sm font-bold hover:bg-slate-700 transition"
                 >
                   انصراف
                 </button>
                 <button 
                   type="submit"
-                  className="px-6 py-3 rounded-xl bg-[#3B82F6] hover:bg-[#3B82F6] text-white text-sm font-bold shadow-lg shadow-[#3B82F6]/25 transition"
+                  className="px-6 py-3 rounded-xl bg-[#5C3A19] hover:bg-[#5C3A19] text-white text-sm font-bold shadow-lg shadow-[#5C3A19]/25 transition"
                 >
                   ثبت در قیف فروش
                 </button>
@@ -988,46 +988,46 @@ export default function App() {
       {/* Activity Modal */}
       {showActivityModal && (
         <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-[#1E293B] border border-[#1E293B] rounded-3xl max-w-lg w-full p-8 shadow-2xl space-y-6" dir="rtl">
-            <div className="flex items-center justify-between pb-4 border-b border-[#1E293B]">
-              <h3 className="text-xl font-bold text-white">ثبت فعالیت و یادآور هوشمند</h3>
-              <button onClick={() => setShowActivityModal(false)} className="text-slate-400 hover:text-white">
+          <div className="bg-[#FFFDF9] border border-[#FFFDF9] rounded-3xl max-w-lg w-full p-8 shadow-2xl space-y-6" dir="rtl">
+            <div className="flex items-center justify-between pb-4 border-b border-[#FFFDF9]">
+              <h3 className="text-xl font-bold text-[#5C3A19]">ثبت فعالیت و یادآور هوشمند</h3>
+              <button onClick={() => setShowActivityModal(false)} className="text-[#5C3A19] hover:text-white">
                 <X className="w-6 h-6" />
               </button>
             </div>
 
             <form onSubmit={handleAddActivity} className="space-y-4">
               <div>
-                <label className="block text-xs font-bold text-slate-300 mb-1.5">عنوان فعالیت / گزارش</label>
+                <label className="block text-xs font-bold text-[#5C3A19] mb-1.5">عنوان فعالیت / گزارش</label>
                 <input 
                   type="text" 
                   value={newActivity.title} 
                   onChange={(e) => setNewActivity({...newActivity, title: e.target.value})}
                   placeholder="مثال: تماس پیگیری پیش‌فاکتور"
-                  className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#3B82F6]"
+                  className="w-full bg-[#FFFDF9] border border-slate-700 rounded-xl px-4 py-3 text-[#5C3A19] text-sm focus:outline-none focus:border-[#5C3A19]"
                   required
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-slate-300 mb-1.5">نام شرکت مرتبط</label>
+                <label className="block text-xs font-bold text-[#5C3A19] mb-1.5">نام شرکت مرتبط</label>
                 <input 
                   type="text" 
                   value={newActivity.leadName} 
                   onChange={(e) => setNewActivity({...newActivity, leadName: e.target.value})}
                   placeholder="مثال: شرکت بازرگانی پارس"
-                  className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#3B82F6]"
+                  className="w-full bg-[#FFFDF9] border border-slate-700 rounded-xl px-4 py-3 text-[#5C3A19] text-sm focus:outline-none focus:border-[#5C3A19]"
                   required
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-slate-300 mb-1.5">یادداشت مذاکره</label>
+                <label className="block text-xs font-bold text-[#5C3A19] mb-1.5">یادداشت مذاکره</label>
                 <textarea 
                   value={newActivity.notes} 
                   onChange={(e) => setNewActivity({...newActivity, notes: e.target.value})}
                   placeholder="نتیجه گفتگو و نکات کلیدی..."
-                  className="w-full bg-[#1E293B] border border-slate-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-[#3B82F6] h-24 resize-none"
+                  className="w-full bg-[#FFFDF9] border border-slate-700 rounded-xl px-4 py-3 text-[#5C3A19] text-sm focus:outline-none focus:border-[#5C3A19] h-24 resize-none"
                 />
               </div>
 
@@ -1035,13 +1035,13 @@ export default function App() {
                 <button 
                   type="button" 
                   onClick={() => setShowActivityModal(false)}
-                  className="px-5 py-3 rounded-xl bg-[#1E293B] text-slate-300 text-sm font-bold hover:bg-slate-700 transition"
+                  className="px-5 py-3 rounded-xl bg-[#FFFDF9] text-[#5C3A19] text-sm font-bold hover:bg-slate-700 transition"
                 >
                   انصراف
                 </button>
                 <button 
                   type="submit"
-                  className="px-6 py-3 rounded-xl bg-[#3B82F6] hover:bg-[#3B82F6] text-white text-sm font-bold shadow-lg shadow-[#3B82F6]/25 transition"
+                  className="px-6 py-3 rounded-xl bg-[#5C3A19] hover:bg-[#5C3A19] text-white text-sm font-bold shadow-lg shadow-[#5C3A19]/25 transition"
                 >
                   ثبت و تنظیم یادآور
                 </button>
