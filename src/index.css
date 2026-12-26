@@ -3,15 +3,15 @@
 @tailwind utilities;
 
 :root {
-  --color-bg: #1E293B;
-  --color-surface: #0F172A;
-  --color-card: #1E293B;
-  --color-border: #334155;
-  --color-primary: #3B82F6;
-  --color-primary-hover: #2563EB;
-  --color-accent: #F8FAFC;
-  --color-text: #F1F5F9;
-  --color-text-muted: #94A3B8;
+  --color-bg: #2C1810;
+  --color-surface: #1E0F0A;
+  --color-card: #2C1810;
+  --color-border: #4A2818;
+  --color-primary: #D4AF37;
+  --color-primary-hover: #F1C40F;
+  --color-accent: #E5C158;
+  --color-text: #FDF6E2;
+  --color-text-muted: #D1B898;
 }
 
 body {
