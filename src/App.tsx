@@ -1,5 +1,5 @@
-import SorkhAccountCenter from "./components/SorkhAccountCenter";
 import React, { useState, useEffect } from 'react';
+import SorkhAccountCenter from "./components/SorkhAccountCenter";
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { INITIAL_LEADS, INITIAL_ACTIVITIES, INITIAL_COURSES, INITIAL_CONTRACTS, INITIAL_PLANS } from './data/mockData';
