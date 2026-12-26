@@ -33,3 +33,5 @@ export const PLANS: Plan[] = [
   { id: 'professional', name: 'حرفه‌ای (تیم فروش)', price: 1290000, period: 'ماهانه', features: ['لید نامحدود', 'قیف فروش پیشرفته', 'گزارش‌های هوشمند مالی', 'دسترسی کامل به دوره‌ها', 'پشتیبانی تلفنی و اختصاصی'], recommended: true },
   { id: 'enterprise', name: 'سازمانی (ویژه شرکت‌ها)', price: 2990000, period: 'ماهانه', features: ['چندکاربره با کنترل دسترسی', 'API اختصاصی و اتوماسیون', 'مشاور اختصاصی فروش', 'آموزش حضوری تیم', 'سخت‌افزار امنیتی'], recommended: false },
 ];
+
+export const INITIAL_PLANS = PLANS;
