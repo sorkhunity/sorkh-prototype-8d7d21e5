@@ -3,24 +3,24 @@
 @tailwind utilities;
 
 :root {
-  --background: #FFFDF9; /* 60% Dominant: Soft warm white & cream background */
-  --foreground: #2D2319;
-  --card: #FFFFFF;
-  --card-foreground: #2D2319;
+  --background: #FFFFFF; /* 60% White background */
+  --foreground: #5C3A19;
+  --card: #FFFFFF; /* 60% Cream & White cards */
+  --card-foreground: #5C3A19;
   --popover: #FFFFFF;
-  --popover-foreground: #2D2319;
-  --primary: #D99B26; /* 10% Accent: Rich golden yellow */
+  --popover-foreground: #5C3A19;
+  --primary: #D99B26; /* 10% Gold accent for primary CTA & highlights */
   --primary-foreground: #FFFFFF;
-  --secondary: #5C3A19; /* 30% Structural: Deep warm brown for navbar, headers, cards */
+  --secondary: #5C3A19; /* 30% Deep warm brown for header, nav, footer, structure */
   --secondary-foreground: #FFFFFF;
-  --muted: #F4EEDC;
-  --muted-foreground: #705A42;
-  --accent: #F5C518; /* 10% Highlight */
-  --accent-foreground: #2D2319;
-  --destructive: #DC2626;
+  --muted: #FFFFFF;
+  --muted-foreground: #D99B26;
+  --accent: #F5C518; /* 10% Yellow accent */
+  --accent-foreground: #5C3A19;
+  --destructive: #F5C518;
   --destructive-foreground: #FFFFFF;
-  --border: #E6D9C2;
-  --input: #E6D9C2;
+  --border: #F5C518;
+  --input: #F5C518;
   --ring: #D99B26;
   --radius: 0.75rem;
 }
