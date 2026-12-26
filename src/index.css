@@ -3,14 +3,14 @@
 @tailwind utilities;
 
 :root {
-  --background: #5C3A19;
-  --surface: #6B4420;
-  --surface-card: #4A2E13;
+  --background: #D99B26;
+  --surface: #C6881B;
+  --surface-card: #5C3A19;
   --text-primary: #FFFFFF;
-  --text-muted: #F3E8DC;
-  --accent: #D99B26;
-  --accent-hover: #F5C518;
-  --border: rgba(217, 155, 38, 0.25);
+  --text-muted: #FDF6E2;
+  --accent: #5C3A19;
+  --accent-hover: #4A2E13;
+  --border: rgba(92, 58, 25, 0.25);
 }
 
 body {
