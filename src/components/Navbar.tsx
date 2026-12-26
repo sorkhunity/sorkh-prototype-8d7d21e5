@@ -1,3 +1,4 @@
+import OrganizationServices from "./OrganizationServices";
 import React, { useState, useEffect } from 'react';
 import { 
   Building2, ArrowRight, Shield, User, LogOut, Lock, CheckCircle, 
@@ -239,7 +240,8 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
             ))}
           </div>
         )}
-      </header>
+      <OrganizationServices business={"سامانه مدیریت فروش و بازرگانی افتخاریان"} />
+</header>
 
       {/* AUTH MODAL */}
       {authModalOpen && (
