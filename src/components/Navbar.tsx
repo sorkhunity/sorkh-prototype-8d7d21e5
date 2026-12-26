@@ -175,15 +175,17 @@ export function Navbar({ currentTab, setCurrentTab, onOpenAdmin }: NavbarProps) 
           {/* Header Action Buttons */}
           <div className="flex items-center gap-3">
             
-            {/* Always visible Admin Panel trigger */}
-            <button
-              onClick={onOpenAdmin}
-              aria-label="پنل مدیریت"
-              className="flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#1E293B] hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-semibold transition"
-            >
-              <Shield className="w-4 h-4 text-[#3B82F6]" />
-              <span className="hidden sm:inline">پنل مدیریت</span>
-            </button>
+            {/* Admin Panel trigger - visible only when user role is owner */}
+            {user && user.role === 'owner' && (
+              <button
+                onClick={onOpenAdmin}
+                aria-label="پنل مدیریت"
+                className="flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#1E293B] hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-semibold transition"
+              >
+                <Shield className="w-4 h-4 text-[#3B82F6]" />
+                <span className="hidden sm:inline">پنل مدیریت</span>
+              </button>
+            )}
 
             {/* Auth / Profile State */}
             {user ? (
